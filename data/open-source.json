@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T02:13:07Z",
+  "generated_at": "2026-12-28T03:01:08Z",
   "username": "JoeyTan21",
-  "merged_pr_count": 47,
+  "merged_pr_count": 48,
   "repo_count": 26,
-  "issue_count": 119,
-  "pr_count": 79,
-  "open_pr_count": 18,
+  "issue_count": 121,
+  "pr_count": 81,
+  "open_pr_count": 19,
   "repos": [
     {
       "name": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
-      "stars": 170368,
+      "stars": 170424,
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "prs": [
         {
@@ -24,7 +24,7 @@
     {
       "name": "docling-project/docling",
       "url": "https://github.com/docling-project/docling",
-      "stars": 72465,
+      "stars": 72505,
       "description": "Get your documents ready for gen AI",
       "prs": [
         {
@@ -38,7 +38,7 @@
     {
       "name": "mlflow/mlflow",
       "url": "https://github.com/mlflow/mlflow",
-      "stars": 30537,
+      "stars": 30653,
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "prs": [
         {
@@ -58,7 +58,7 @@
     {
       "name": "huggingface/datasets",
       "url": "https://github.com/huggingface/datasets",
-      "stars": 22298,
+      "stars": 22301,
       "description": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools",
       "prs": [
         {
@@ -72,7 +72,7 @@
     {
       "name": "pydantic/pydantic-ai",
       "url": "https://github.com/pydantic/pydantic-ai",
-      "stars": 21954,
+      "stars": 21977,
       "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
       "prs": [
         {
@@ -86,7 +86,7 @@
     {
       "name": "huggingface/trl",
       "url": "https://github.com/huggingface/trl",
-      "stars": 20100,
+      "stars": 20108,
       "description": "Train transformer language models with reinforcement learning.",
       "prs": [
         {
@@ -100,7 +100,7 @@
     {
       "name": "huggingface/sentence-transformers",
       "url": "https://github.com/huggingface/sentence-transformers",
-      "stars": 19430,
+      "stars": 19435,
       "description": "State-of-the-Art Embeddings, Retrieval, and Reranking",
       "prs": [
         {
@@ -132,7 +132,7 @@
     {
       "name": "wxt-dev/wxt",
       "url": "https://github.com/wxt-dev/wxt",
-      "stars": 10883,
+      "stars": 10887,
       "description": "⚡ Next-gen Web Extension Framework",
       "prs": [
         {
@@ -146,7 +146,7 @@
     {
       "name": "huggingface/accelerate",
       "url": "https://github.com/huggingface/accelerate",
-      "stars": 9998,
+      "stars": 9997,
       "description": "🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration, automatic mixed precision (including fp8), and easy-to-configure FSDP and DeepSpeed support",
       "prs": [
         {
@@ -160,7 +160,7 @@
     {
       "name": "tobymao/sqlglot",
       "url": "https://github.com/tobymao/sqlglot",
-      "stars": 9904,
+      "stars": 9906,
       "description": "Python SQL Parser and Transpiler",
       "prs": [
         {
@@ -174,7 +174,7 @@
     {
       "name": "unit8co/darts",
       "url": "https://github.com/unit8co/darts",
-      "stars": 9639,
+      "stars": 9642,
       "description": "A python library for user-friendly forecasting and anomaly detection on time series.",
       "prs": [
         {
@@ -188,7 +188,7 @@
     {
       "name": "py-why/dowhy",
       "url": "https://github.com/py-why/dowhy",
-      "stars": 8461,
+      "stars": 8463,
       "description": "DoWhy is a Python library for causal inference that supports explicit modeling and testing of causal assumptions. DoWhy is based on a unified language for causal inference, combining causal graphical models and potential outcomes frameworks. ",
       "prs": [
         {
@@ -214,9 +214,15 @@
     {
       "name": "holoviz/panel",
       "url": "https://github.com/holoviz/panel",
-      "stars": 5856,
+      "stars": 5857,
       "description": "Panel: The powerful data exploration & web app framework for Python",
       "prs": [
+        {
+          "number": 9515,
+          "title": "fix: Render falsy values such as an empty list in the JSON pane",
+          "url": "https://github.com/holoviz/panel/pull/9515",
+          "merged_at": "2026-12-27T05:27:48Z"
+        },
         {
           "number": 9480,
           "title": "fix: Reset DiscreteSlider value when its options are cleared",
@@ -270,7 +276,7 @@
     {
       "name": "pydantic/logfire",
       "url": "https://github.com/pydantic/logfire",
-      "stars": 4623,
+      "stars": 4628,
       "description": "AI observability platform for production LLM and agent systems.",
       "prs": [
         {
@@ -296,7 +302,7 @@
     {
       "name": "TransformerLensOrg/TransformerLens",
       "url": "https://github.com/TransformerLensOrg/TransformerLens",
-      "stars": 4202,
+      "stars": 4207,
       "description": "A library for mechanistic interpretability of GPT-style language models",
       "prs": [
         {
@@ -310,7 +316,7 @@
     {
       "name": "UKGovernmentBEIS/inspect_ai",
       "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
-      "stars": 3675,
+      "stars": 3689,
       "description": "Inspect: A framework for large language model evaluations",
       "prs": [
         {
@@ -324,7 +330,7 @@
     {
       "name": "narwhals-dev/narwhals",
       "url": "https://github.com/narwhals-dev/narwhals",
-      "stars": 1788,
+      "stars": 1789,
       "description": "Lightweight and extensible compatibility layer between dataframe libraries!",
       "prs": [
         {
@@ -338,7 +344,7 @@
     {
       "name": "tensorly/tensorly",
       "url": "https://github.com/tensorly/tensorly",
-      "stars": 1696,
+      "stars": 1697,
       "description": "TensorLy: Tensor Learning in Python.",
       "prs": [
         {
@@ -440,7 +446,7 @@
     {
       "name": "optimagic-dev/optimagic",
       "url": "https://github.com/optimagic-dev/optimagic",
-      "stars": 325,
+      "stars": 326,
       "description": "optimagic is a Python package for numerical optimization. It is a unified interface to optimizers from SciPy, NlOpt and other packages.  optimagic's minimize function works just like SciPy's, so you don't have to adjust your code. You simply get more optimizers for free. On top you get diagnostic tools, parallel numerical derivatives and more.",
       "prs": [
         {
