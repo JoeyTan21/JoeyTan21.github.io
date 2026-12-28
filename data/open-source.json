@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T03:01:08Z",
+  "generated_at": "2026-12-28T17:50:50Z",
   "username": "JoeyTan21",
-  "merged_pr_count": 48,
+  "merged_pr_count": 49,
   "repo_count": 26,
-  "issue_count": 121,
-  "pr_count": 81,
-  "open_pr_count": 19,
+  "issue_count": 123,
+  "pr_count": 83,
+  "open_pr_count": 20,
   "repos": [
     {
       "name": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
-      "stars": 170424,
+      "stars": 170458,
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "prs": [
         {
@@ -24,7 +24,7 @@
     {
       "name": "docling-project/docling",
       "url": "https://github.com/docling-project/docling",
-      "stars": 72505,
+      "stars": 72534,
       "description": "Get your documents ready for gen AI",
       "prs": [
         {
@@ -38,7 +38,7 @@
     {
       "name": "mlflow/mlflow",
       "url": "https://github.com/mlflow/mlflow",
-      "stars": 30653,
+      "stars": 30731,
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "prs": [
         {
@@ -58,7 +58,7 @@
     {
       "name": "huggingface/datasets",
       "url": "https://github.com/huggingface/datasets",
-      "stars": 22301,
+      "stars": 22302,
       "description": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools",
       "prs": [
         {
@@ -72,7 +72,7 @@
     {
       "name": "pydantic/pydantic-ai",
       "url": "https://github.com/pydantic/pydantic-ai",
-      "stars": 21977,
+      "stars": 21994,
       "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
       "prs": [
         {
@@ -86,7 +86,7 @@
     {
       "name": "huggingface/trl",
       "url": "https://github.com/huggingface/trl",
-      "stars": 20108,
+      "stars": 20113,
       "description": "Train transformer language models with reinforcement learning.",
       "prs": [
         {
@@ -100,7 +100,7 @@
     {
       "name": "huggingface/sentence-transformers",
       "url": "https://github.com/huggingface/sentence-transformers",
-      "stars": 19435,
+      "stars": 19437,
       "description": "State-of-the-Art Embeddings, Retrieval, and Reranking",
       "prs": [
         {
@@ -132,7 +132,7 @@
     {
       "name": "wxt-dev/wxt",
       "url": "https://github.com/wxt-dev/wxt",
-      "stars": 10887,
+      "stars": 10889,
       "description": "⚡ Next-gen Web Extension Framework",
       "prs": [
         {
@@ -146,7 +146,7 @@
     {
       "name": "huggingface/accelerate",
       "url": "https://github.com/huggingface/accelerate",
-      "stars": 9997,
+      "stars": 9996,
       "description": "🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration, automatic mixed precision (including fp8), and easy-to-configure FSDP and DeepSpeed support",
       "prs": [
         {
@@ -160,7 +160,7 @@
     {
       "name": "tobymao/sqlglot",
       "url": "https://github.com/tobymao/sqlglot",
-      "stars": 9906,
+      "stars": 9910,
       "description": "Python SQL Parser and Transpiler",
       "prs": [
         {
@@ -188,7 +188,7 @@
     {
       "name": "py-why/dowhy",
       "url": "https://github.com/py-why/dowhy",
-      "stars": 8463,
+      "stars": 8464,
       "description": "DoWhy is a Python library for causal inference that supports explicit modeling and testing of causal assumptions. DoWhy is based on a unified language for causal inference, combining causal graphical models and potential outcomes frameworks. ",
       "prs": [
         {
@@ -214,9 +214,15 @@
     {
       "name": "holoviz/panel",
       "url": "https://github.com/holoviz/panel",
-      "stars": 5857,
+      "stars": 5858,
       "description": "Panel: The powerful data exploration & web app framework for Python",
       "prs": [
+        {
+          "number": 9549,
+          "title": "fix: Handle empty cells when indexing, deleting and overriding in GridSpec",
+          "url": "https://github.com/holoviz/panel/pull/9549",
+          "merged_at": "2026-12-28T12:32:51Z"
+        },
         {
           "number": 9515,
           "title": "fix: Render falsy values such as an empty list in the JSON pane",
@@ -276,7 +282,7 @@
     {
       "name": "pydantic/logfire",
       "url": "https://github.com/pydantic/logfire",
-      "stars": 4628,
+      "stars": 4630,
       "description": "AI observability platform for production LLM and agent systems.",
       "prs": [
         {
@@ -302,7 +308,7 @@
     {
       "name": "TransformerLensOrg/TransformerLens",
       "url": "https://github.com/TransformerLensOrg/TransformerLens",
-      "stars": 4207,
+      "stars": 4209,
       "description": "A library for mechanistic interpretability of GPT-style language models",
       "prs": [
         {
@@ -316,7 +322,7 @@
     {
       "name": "UKGovernmentBEIS/inspect_ai",
       "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
-      "stars": 3689,
+      "stars": 3695,
       "description": "Inspect: A framework for large language model evaluations",
       "prs": [
         {
@@ -358,7 +364,7 @@
     {
       "name": "skrub-data/skrub",
       "url": "https://github.com/skrub-data/skrub",
-      "stars": 1685,
+      "stars": 1687,
       "description": "Machine learning with dataframes",
       "prs": [
         {
