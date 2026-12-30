@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T16:47:06Z",
+  "generated_at": "2026-12-30T16:54:01Z",
   "username": "JoeyTan21",
   "merged_pr_count": 50,
   "repo_count": 26,
-  "issue_count": 127,
-  "pr_count": 87,
-  "open_pr_count": 23,
+  "issue_count": 128,
+  "pr_count": 88,
+  "open_pr_count": 24,
   "repos": [
     {
       "name": "huggingface/transformers",
@@ -38,7 +38,7 @@
     {
       "name": "mlflow/mlflow",
       "url": "https://github.com/mlflow/mlflow",
-      "stars": 30909,
+      "stars": 30910,
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "prs": [
         {
